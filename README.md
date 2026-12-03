@@ -132,22 +132,21 @@ A curated list of the best open-source bank feed automation & open banking integ
 
 
 
+## Sector Overview & Market Dynamics
+
+The global open banking and bank feed automation market is estimated at **$42 billion to $46.5 billion in 2026** (up from ~$35B–$37B in 2025), growing at a projected **15%–25% CAGR**. The sector is **fragmented** with low overall concentration: while major networks like Visa (Tink), Mastercard (Finicity), and Plaid lead specific regions and verticals, the top players capture a modest share alongside a large ecosystem of regional aggregators, compliance networks, and accounting platforms.
+
+---
+
 ## SaaS / Hosted Platforms
 
-
-
-* [Xero (Automated Bank Feeds)](https://xero.com) - Cloud accounting platform featuring direct bank feeds with over 21,000 global financial institutions, AI-assisted bank reconciliation, and automated cash-coding rules.
-
-* [Plaid](https://plaid.com) - Leading financial data network and Open Finance API enabling applications to connect securely to 12,000+ banks for real-time transaction feeds, balances, identity, and ACH auth.
-
-* [Envestnet Yodlee](https://yodlee.com) - Enterprise financial data aggregation and Open Banking analytics platform delivering normalized bank feeds, transaction enrichment, and credit insights globally.
-
-* [Mastercard Open Banking (formerly Finicity)](https://mastercard.com) - Enterprise Open Banking platform providing real-time bank account verification, transaction data feeds, cash-flow underwriting, and payment initiation.
-
-* [Tink (Visa)](https://tink.com) - European Open Banking platform offering unified APIs for real-time bank account aggregation, transaction enrichment, income verification, and Pay by Bank.
-
-* [TrueLayer](https://truelayer.com) - Global Open Banking network powering instant bank-to-bank payments, real-time account data feeds, and identity verification across the UK and Europe.
-
-* [QuickBooks Online (Intuit Bank Feeds)](https://intuit.com) - Small-business accounting platform offering automated daily bank and credit card feeds, Intuit Assist categorization, and instant reconciliation.
-
-* [FreshBooks](https://freshbooks.com) - Cloud accounting and invoicing software featuring automated bank connections, daily expense imports, and receipt-to-transaction matching.
+| Platform | Description | Company Size (Revenue / Valuation) | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| [Tink (Visa)](https://tink.com) | European Open Banking platform offering unified APIs for real-time bank account aggregation, transaction enrichment, income verification, and Pay by Bank. | ~$40.0B annual revenue (Visa FY25; Tink acquired for €1.8B) | Enterprise/volume-based contract (no public self-serve tier) | Free forever developer sandbox (`console.tink.com`) with simulated/mock bank providers only; no live consumer data |
+| [Mastercard Open Banking (formerly Finicity)](https://mastercard.com) | Enterprise Open Banking platform providing real-time bank account verification, transaction data feeds, cash-flow underwriting, and payment initiation. | ~$32.8B annual revenue (Mastercard FY25; Finicity acquired for $825M) | Custom enterprise/API-volume contract (no public self-serve tier) | Free forever "Test Drive" sandbox with unlimited mock data & test institutions; no live production free trial |
+| [QuickBooks Online (Intuit Bank Feeds)](https://intuit.com) | Small-business accounting platform offering automated daily bank and credit card feeds, Intuit Assist categorization, and instant reconciliation. | ~$18.8B annual revenue (Intuit FY25) | $20/mo (Solopreneur) / $38/mo (Simple Start) | 30-day free trial with full tier access (or QuickBooks Free at $0/mo with strict monthly invoice & receipt caps) |
+| [Xero (Automated Bank Feeds)](https://xero.com) | Cloud accounting platform featuring direct bank feeds with over 21,000 global financial institutions, AI-assisted bank reconciliation, and automated cash-coding rules. | ~$1.58B annual revenue (FY26; NZ$2.75B) | $29/mo (Starter / Ignite plan) | 30-day free trial with full core feature access (no credit card required); Starter tier caps at ~20 invoices & ~10 bills/mo |
+| [Envestnet Yodlee](https://yodlee.com) | Enterprise financial data aggregation and Open Banking analytics platform delivering normalized bank feeds, transaction enrichment, and credit insights globally. | ~$1.25B–$1.3B annual revenue (FY24; taken private by Bain Capital in 2025) | Activity-based + platform fee (Launch/Enterprise quote) | Free forever developer sandbox with preconfigured test users & mock data only; no live financial institution linking |
+| [Plaid](https://plaid.com) | Leading financial data network and Open Finance API enabling applications to connect securely to 12,000+ banks for real-time transaction feeds, balances, identity, and ACH auth. | ~$8.0B valuation (2026); ~$500M+ ARR | Pay-as-you-go (~$0.25–$0.60/mo per Transactions item; ~$1.00–$1.25 per Auth connection) | Free forever Sandbox (unlimited mock data) + Production Trial capped at **10 live Production Items** for the team lifetime |
+| [FreshBooks](https://freshbooks.com) | Cloud accounting and invoicing software featuring automated bank connections, daily expense imports, and receipt-to-transaction matching. | ~$1.0B valuation (~$55M–$78M est. annual revenue) | $23/mo (Lite plan; 1 user, up to 5 billable clients) | 30-day free trial with full feature access (no credit card required) |
+| [TrueLayer](https://truelayer.com) | Global Open Banking network powering instant bank-to-bank payments, real-time account data feeds, and identity verification across the UK and Europe. | ~$700M valuation; £28.2M (~$36.6M) FY25 revenue | Scale tier est. from ~$261/mo + per-transaction fees | Free forever Sandbox (`api.truelayer-sandbox.com`) with mock providers & test payment caps; no live customer access |
