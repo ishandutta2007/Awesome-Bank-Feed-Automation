@@ -1,144 +1,100 @@
-# Awesome-Bank-Feed-Automation
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Bank Feed Automation — Open-Source Bank Feeds, Open Banking APIs, Statement Parsers & SaaS Platforms" width="100%" />
+</p>
 
-# Awesome Bank Feed Automation [![Awesome](https://awesome.re)](https://awesome.re)
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🏦 Awesome Bank Feed Automation
 
+> **A curated, SEO-friendly directory of open-source bank feed automation, Open Banking / PSD2 / HBCI / FinTS & OFX connectors, self-hosted personal & business finance managers, open-source ERP & accounting suites, bank statement parsers (MT940, CAMT.053, OFX, QIF, CSV, PDF), and commercial SaaS bank feed platforms.**
 
-Top Bank Feed Automation (Opensource) 🌟 Star if you like it! 🌟
-
-
-
-A curated list of the best open-source bank feed automation & open banking integration software, Open Banking / PSD2 / HBCI / FinTS & OFX banking connectors (AqBanking / Woob / Open Bank Project), self-hosted personal & business finance managers with automated bank sync (Firefly III / Actual Budget / Maybe), open-source ERP & accounting suites with bank reconciliation (Odoo / ERPNext / Akaunting), bank statement parsers (MT940 / CAMT.053 / OFX / QIF), and commercial SaaS bank feed & open banking platforms.
-
-
-
-## Contents
-
-
-
-- [Open-Source Software](#open-source-software)
-
-  - [Open Banking APIs, Bank Scrapers & Direct Bank Feed Protocols (Plaid / Tink / TrueLayer Alternatives)](#open-banking-apis-bank-scrapers--direct-bank-feed-protocols-plaid--tink--truelayer-alternatives)
-
-  - [Self-Hosted Personal & Business Finance Apps with Automated Bank Sync](#self-hosted-personal--business-finance-apps-with-automated-bank-sync)
-
-  - [Open-Source Accounting & ERP Suites with Bank Reconciliation (Xero / QuickBooks Alternatives)](#open-source-accounting--erp-suites-with-bank-reconciliation-xero--quickbooks-alternatives)
-
-  - [Plain-Text Accounting Bank Importers & Automated Categorization Engines](#plain-text-accounting-bank-importers--automated-categorization-engines)
-
-  - [Bank Statement Parsers (MT940, CAMT.053, OFX, QIF, CSV & PDF)](#bank-statement-parsers-mt940-camt053-ofx-qif-csv--pdf)
-
-  - [Workflow Automation & Financial Ledger Sync Engines](#workflow-automation--financial-ledger-sync-engines)
-
-- [SaaS / Hosted Platforms](#saas--hosted-platforms)
-
-- [Contributing](#contributing)
-
-- [License](#license)
-
-
+🌟 *Star this repository if you find it useful!* 🌟
 
 ---
 
+## 📑 Contents
 
-
-## Open-Source Software
-
-
-
-### Open Banking APIs, Bank Scrapers & Direct Bank Feed Protocols (Plaid / Tink / TrueLayer Alternatives)
-
-
-
-* [Open Bank Project (TESOBE)](https://openbankproject.com) - Leading open-source API platform for banks and fintechs providing standardized PSD2/Open Banking endpoints for account aggregation, transaction feeds, and payment initiation. ([Source Code](https://github.com))
-
-* [AqBanking](https://aquamaniac.de) - Mature open-source C library and CLI tool supporting online banking protocols (HBCI, FinTS, EBICS, OFX Direct Connect) to fetch live bank statements and balances automatically. ([Source Code](https://github.com))
-
-* [Woob (Web Outside Of Browsers)](https://woob.tech) - Open-source Python library and modular scraping framework supporting 100+ European and international banks to pull accounts, transactions, and statements via API/JSON. ([Source Code](https://gitlab.com))
-
-* [plaid2text / plaid-sync](https://github.com) - Open-source CLI utilities for automating daily transaction downloads from Plaid-connected bank accounts into local databases and plain-text ledgers.
-
-* [SimpleFIN Bridge Clients](https://simplefin.org) - Open protocol and community open-source connectors enabling read-only, privacy-preserving bank transaction syncing into self-hosted finance apps.
-
-
-
-### Self-Hosted Personal & Business Finance Apps with Automated Bank Sync
-
-
-
-* [Firefly III & Firefly III Data Importer](https://firefly-iii.org) - Self-hosted open-source personal and small-business finance manager featuring automated bank feed imports via GoCardless (Nordigen), Spectre/Salt Edge, CSV/CAMT.053, and rule-based transaction categorization. ([Source Code](https://github.com))
-
-* [Actual Budget](https://actualbudget.org) - Local-first, open-source personal and small-business budgeting and cash-flow tool supporting automated bank syncing via GoCardless (EU/UK) and SimpleFIN (US/Canada). ([Source Code](https://github.com))
-
-* [Maybe Finance](https://maybefinance.com) - Modern open-source personal finance and wealth management platform supporting multi-account aggregation, automated transaction syncing, and net-worth tracking. ([Source Code](https://github.com))
-
-* [KMyMoney](https://kmymoney.org) - Cross-platform open-source double-entry finance manager with built-in AqBanking and OFX/HBCI online banking support for automated statement retrieval. ([Source Code](https://kde.org))
-
-
-
-### Open-Source Accounting & ERP Suites with Bank Reconciliation (Xero / QuickBooks Alternatives)
-
-
-
-* [Odoo Accounting & Bank Synchronization](https://odoo.com) - Modular open-source ERP and accounting suite backed by the Odoo Community Association (`account_statement_import_*`, `account_reconcile_oca`) supporting automated bank feeds, CAMT.053/MT940/OFX imports, and AI reconciliation matching. ([Source Code](https://github.com))
-
-* [ERPNext Accounting](https://erpnext.com) - Comprehensive open-source ERP featuring Plaid bank feed integration, automated bank statement import, rule-based transaction matching, and multi-currency bank reconciliation. ([Source Code](https://github.com))
-
-* [Akaunting](https://akaunting.com) - Free, open-source online accounting software supporting bank account connections, automated transaction imports, reconciliation rules, and cash-flow dashboards. ([Source Code](https://github.com))
-
-* [BigCapital](https://bigcapital.ly) - Modern open-source core accounting and financial reporting application featuring bank feed imports, automated categorization rules, and instant bank reconciliation. ([Source Code](https://github.com))
-
-* [GnuCash](https://gnucash.org) - Mature open-source double-entry accounting software featuring integrated AqBanking (HBCI/FinTS/OFX) support to download bank transactions directly into accounts. ([Source Code](https://github.com))
-
-
-
-### Plain-Text Accounting Bank Importers & Automated Categorization Engines
-
-
-
-* [Beancount & Fava (`beancount-reds-importers`)](https://github.io) - Open-source double-entry plain-text accounting ecosystem with modular bank statement importers (`OFX`, `CSV`, `QFX`) and automated matching pipelines. ([Source Code](https://github.com))
-
-* [smart_importer](https://github.com) - Machine-learning plugin for Beancount and Fava that trains on historical ledger entries to automatically predict and assign expense/income accounts to imported bank feeds.
-
-* [hledger](https://hledger.org) - Cross-platform plain-text accounting tool featuring powerful declarative CSV/OFX import rules for automating bank feed ingestion and reconciliation. ([Source Code](https://github.com))
-
-
-
-### Bank Statement Parsers (MT940, CAMT.053, OFX, QIF, CSV & PDF)
-
-
-
-* [ofxparse & ofxtools](https://github.com) - Pure Python open-source libraries for parsing and validating OFX (Open Financial Exchange) and QFX bank feed files.
-
-* [mt940 (WoLpH)](https://github.com) - Fast, battle-tested open-source Python library for parsing SWIFT MT940 corporate bank statement files into structured objects.
-
-* [Moov ISO 20022 (`camt.053` / `camt.054`)](https://github.com) - Open-source Go library for parsing and generating ISO 20022 XML bank-to-customer statement and notification feeds.
-
-* [Tabula & Docling](https://tabula.technology) - Open-source PDF table and document extraction tools used to convert locked PDF bank statements into structured CSV/JSON feeds. ([Source Code](https://github.com))
-
-
-
-### Workflow Automation & Financial Ledger Sync Engines
-
-
-
-* [n8n](https://n8n.io) - Fair-code / open-source workflow automation platform with native PostgreSQL, Google Sheets, webhook, and AI Agent nodes for syncing bank feed webhooks into ERPs and Slack alerts. ([Source Code](https://github.com))
-
-* [Formance Ledger & Blnk](https://formance.com) - Open-source programmable financial ledgers designed to ingest bank feed transactions and automate real-time reconciliation across fintech accounts. ([Source Code](https://github.com))
-
-
+- [🛠️ Open-Source Software](#️-open-source-software)
+  - [🔌 Open Banking APIs, Bank Scrapers & Direct Bank Feed Protocols](#-open-banking-apis-bank-scrapers--direct-bank-feed-protocols)
+  - [💰 Self-Hosted Personal & Business Finance Apps with Automated Bank Sync](#-self-hosted-personal--business-finance-apps-with-automated-bank-sync)
+  - [📊 Open-Source Accounting & ERP Suites with Bank Reconciliation](#-open-source-accounting--erp-suites-with-bank-reconciliation)
+  - [📒 Plain-Text Accounting Bank Importers & Categorization Engines](#-plain-text-accounting-bank-importers--categorization-engines)
+  - [📄 Bank Statement Parsers (MT940, CAMT.053, OFX, QIF, CSV & PDF)](#-bank-statement-parsers-mt940-camt053-ofx-qif-csv--pdf)
+  - [⚙️ Workflow Automation & Financial Ledger Sync Engines](#️-workflow-automation--financial-ledger-sync-engines)
+- [📈 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [📊 Star History](#-star-history)
+- [🤝 Contributing](#-contributing)
+- [💖 Support](#-support)
+- [📜 License](#-license)
 
 ---
 
+## 🛠️ Open-Source Software
 
+### 🔌 Open Banking APIs, Bank Scrapers & Direct Bank Feed Protocols
 
-## Sector Overview & Market Dynamics
+* [Open Bank Project (OBP-API)](https://github.com/OpenBankProject/OBP-API) [![GitHub stars](https://img.shields.io/github/stars/OpenBankProject/OBP-API?style=social&color=white)](https://github.com/OpenBankProject/OBP-API/stargazers) — Leading open-source API platform for banks and fintechs providing standardized PSD2/Open Banking endpoints for account aggregation, transaction feeds, and payment initiation.
+* [monetr](https://github.com/monetr/monetr) [![GitHub stars](https://img.shields.io/github/stars/monetr/monetr?style=social&color=white)](https://github.com/monetr/monetr/stargazers) — Self-hosted budgeting and cash-flow automation app with native Plaid & SimpleFIN bank feed synchronization.
+* [Plaid Python (`plaid-python`)](https://github.com/plaid/plaid-python) [![GitHub stars](https://img.shields.io/github/stars/plaid/plaid-python?style=social&color=white)](https://github.com/plaid/plaid-python/stargazers) — Official open-source Python client library for integrating Plaid's bank feed, transaction, balance, and identity APIs.
+* [AqBanking](https://www.aquamaniac.de/rdm/projects/aqbanking) — Mature open-source C library and CLI tool supporting online banking protocols (HBCI, FinTS, EBICS, OFX Direct Connect) to fetch live bank statements and balances automatically.
+* [Woob (Web Outside Of Browsers)](https://gitlab.com/woob/woob) — Open-source Python library and modular scraping framework supporting 100+ European and international banks to pull accounts, transactions, and statements via API/JSON.
+
+### 💰 Self-Hosted Personal & Business Finance Apps with Automated Bank Sync
+
+* [Maybe Finance](https://github.com/maybe-finance/maybe) [![GitHub stars](https://img.shields.io/github/stars/maybe-finance/maybe?style=social&color=white)](https://github.com/maybe-finance/maybe/stargazers) — Modern open-source personal finance and wealth management platform supporting multi-account aggregation, automated transaction syncing, and net-worth tracking.
+* [Actual Budget](https://github.com/actualbudget/actual) [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers) — Local-first, open-source personal and small-business budgeting and cash-flow tool supporting automated bank syncing via GoCardless (EU/UK) and SimpleFIN (US/Canada).
+* [Firefly III](https://github.com/firefly-iii/firefly-iii) [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) — Self-hosted open-source personal and small-business finance manager featuring automated bank feed imports via GoCardless (Nordigen), Spectre/Salt Edge, CSV/CAMT.053, and rule-based categorization.
+* [Ghostfolio](https://github.com/ghostfolio/ghostfolio) [![GitHub stars](https://img.shields.io/github/stars/ghostfolio/ghostfolio?style=social&color=white)](https://github.com/ghostfolio/ghostfolio/stargazers) — Open-source wealth management and portfolio tracker with automated asset/account data feeds and net-worth analytics.
+* [ezBookkeeping](https://github.com/mayswind/ezbookkeeping) [![GitHub stars](https://img.shields.io/github/stars/mayswind/ezbookkeeping?style=social&color=white)](https://github.com/mayswind/ezbookkeeping/stargazers) — Lightweight, self-hosted personal finance app supporting CSV/OFX/QFX/MT940 bank statement imports and multi-currency tracking.
+* [KMyMoney](https://github.com/KDE/kmymoney) [![GitHub stars](https://img.shields.io/github/stars/KDE/kmymoney?style=social&color=white)](https://github.com/KDE/kmymoney/stargazers) — Cross-platform open-source double-entry finance manager with built-in AqBanking and OFX/HBCI online banking support for automated statement retrieval.
+
+### 📊 Open-Source Accounting & ERP Suites with Bank Reconciliation
+
+* [Odoo Accounting](https://github.com/odoo/odoo) [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) — Modular open-source ERP and accounting suite supporting automated bank feeds, CAMT.053/MT940/OFX imports, and AI reconciliation matching.
+* [ERPNext](https://github.com/frappe/erpnext) [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) — Comprehensive open-source ERP featuring Plaid bank feed integration, automated bank statement import, rule-based transaction matching, and multi-currency bank reconciliation.
+* [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) — Open-source invoicing, expense, and bank-feed integration platform with Nordigen/GoCardless and Yodlee bank sync support.
+* [Akaunting](https://github.com/akaunting/akaunting) [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) — Free, open-source online accounting software supporting bank account connections, automated transaction imports, reconciliation rules, and cash-flow dashboards.
+* [GnuCash](https://github.com/Gnucash/gnucash) [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) — Mature open-source double-entry accounting software featuring integrated AqBanking (HBCI/FinTS/OFX) support to download bank transactions directly into accounts.
+* [BigCapital](https://github.com/bigcapitalhq/bigcapital) [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) — Modern open-source core accounting and financial reporting application featuring bank feed imports, automated categorization rules, and instant bank reconciliation.
+
+### 📒 Plain-Text Accounting Bank Importers & Categorization Engines
+
+* [Beancount](https://github.com/beancount/beancount) [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) — Double-entry plain-text accounting system with modular bank statement importers (`OFX`, `CSV`, `QFX`) and automated matching pipelines.
+* [Ledger](https://github.com/ledger/ledger) [![GitHub stars](https://img.shields.io/github/stars/ledger/ledger?style=social&color=white)](https://github.com/ledger/ledger/stargazers) — Powerful, double-entry command-line accounting system with automated CSV/OFX bank feed conversion workflows.
+* [hledger](https://github.com/simonmichael/hledger) [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) — Cross-platform plain-text accounting tool featuring powerful declarative CSV/OFX import rules for automating bank feed ingestion and reconciliation.
+* [smart_importer](https://github.com/beancount/smart_importer) [![GitHub stars](https://img.shields.io/github/stars/beancount/smart_importer?style=social&color=white)](https://github.com/beancount/smart_importer/stargazers) — Machine-learning plugin for Beancount and Fava that trains on historical ledger entries to automatically predict and assign expense/income accounts to imported bank feeds.
+
+### 📄 Bank Statement Parsers (MT940, CAMT.053, OFX, QIF, CSV & PDF)
+
+* [Docling](https://github.com/docling-project/docling) [![GitHub stars](https://img.shields.io/github/stars/docling-project/docling?style=social&color=white)](https://github.com/docling-project/docling/stargazers) — Open-source document extraction and parsing framework used to convert locked PDF bank statements into structured JSON/CSV feeds.
+* [Tabula](https://github.com/tabulapdf/tabula) [![GitHub stars](https://img.shields.io/github/stars/tabulapdf/tabula?style=social&color=white)](https://github.com/tabulapdf/tabula/stargazers) — Open-source tool for liberating data tables locked inside PDF bank statements into structured CSV/Excel feeds.
+* [ofxstatement](https://github.com/kedder/ofxstatement) [![GitHub stars](https://img.shields.io/github/stars/kedder/ofxstatement?style=social&color=white)](https://github.com/kedder/ofxstatement/stargazers) — Extensible Python tool to convert proprietary bank statement formats (CSV, XML, PDF) into standard OFX files for GnuCash and other finance apps.
+* [ofxtools](https://github.com/csingley/ofxtools) [![GitHub stars](https://img.shields.io/github/stars/csingley/ofxtools?style=social&color=white)](https://github.com/csingley/ofxtools/stargazers) — Pure Python library for working with OFX (Open Financial Exchange) data, including OFX Direct Connect client capabilities.
+* [ofxparse](https://github.com/jseutter/ofxparse) [![GitHub stars](https://img.shields.io/github/stars/jseutter/ofxparse?style=social&color=white)](https://github.com/jseutter/ofxparse/stargazers) — Lightweight Python library for parsing OFX and QFX bank feed files into structured Python objects.
+* [mt940 (`WoLpH`)](https://github.com/WoLpH/mt940) [![GitHub stars](https://img.shields.io/github/stars/WoLpH/mt940?style=social&color=white)](https://github.com/WoLpH/mt940/stargazers) — Fast, battle-tested open-source Python library for parsing SWIFT MT940 corporate bank statement files into structured objects.
+* [Moov ISO 20022 (`camt.053` / `camt.054`)](https://github.com/moov-io/iso20022) [![GitHub stars](https://img.shields.io/github/stars/moov-io/iso20022?style=social&color=white)](https://github.com/moov-io/iso20022/stargazers) — Open-source Go library for parsing and generating ISO 20022 XML bank-to-customer statement and notification feeds.
+
+### ⚙️ Workflow Automation & Financial Ledger Sync Engines
+
+* [n8n](https://github.com/n8n-io/n8n) [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers) — Fair-code / open-source workflow automation platform with native PostgreSQL, Google Sheets, webhook, and AI Agent nodes for syncing bank feed webhooks into ERPs and Slack alerts.
+* [TigerBeetle](https://github.com/tigerbeetle/tigerbeetle) [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers) — Distributed financial accounting database designed for mission-critical safety and performance when recording high-volume bank feed settlements.
+* [Formance Ledger](https://github.com/formancehq/ledger) [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) — Open-source programmable financial ledger designed to ingest bank feed transactions and automate real-time reconciliation across fintech accounts.
+* [Blnk](https://github.com/blnkfinance/blnk) [![GitHub stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers) — Open-source financial ledger backend for fintechs to track balances, ingest bank feeds, and automate transaction reconciliation.
+
+---
+
+## 📈 Sector Overview & Market Dynamics
 
 The global open banking and bank feed automation market is estimated at **$42 billion to $46.5 billion in 2026** (up from ~$35B–$37B in 2025), growing at a projected **15%–25% CAGR**. The sector is **fragmented** with low overall concentration: while major networks like Visa (Tink), Mastercard (Finicity), and Plaid lead specific regions and verticals, the top players capture a modest share alongside a large ecosystem of regional aggregators, compliance networks, and accounting platforms.
 
 ---
 
-## SaaS / Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Platform | Description | Company Size (Revenue / Valuation) | Starting Price | Free Tier / Trial Limits |
 | :--- | :--- | :--- | :--- | :--- |
@@ -150,3 +106,33 @@ The global open banking and bank feed automation market is estimated at **$42 bi
 | [Plaid](https://plaid.com) | Leading financial data network and Open Finance API enabling applications to connect securely to 12,000+ banks for real-time transaction feeds, balances, identity, and ACH auth. | ~$8.0B valuation (2026); ~$500M+ ARR | Pay-as-you-go (~$0.25–$0.60/mo per Transactions item; ~$1.00–$1.25 per Auth connection) | Free forever Sandbox (unlimited mock data) + Production Trial capped at **10 live Production Items** for the team lifetime |
 | [FreshBooks](https://freshbooks.com) | Cloud accounting and invoicing software featuring automated bank connections, daily expense imports, and receipt-to-transaction matching. | ~$1.0B valuation (~$55M–$78M est. annual revenue) | $23/mo (Lite plan; 1 user, up to 5 billable clients) | 30-day free trial with full feature access (no credit card required) |
 | [TrueLayer](https://truelayer.com) | Global Open Banking network powering instant bank-to-bank payments, real-time account data feeds, and identity verification across the UK and Europe. | ~$700M valuation; £28.2M (~$36.6M) FY25 revenue | Scale tier est. from ~$261/mo + per-transaction fees | Free forever Sandbox (`api.truelayer-sandbox.com`) with mock providers & test payment caps; no live customer access |
+
+---
+
+## 📊 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Bank-Feed-Automation&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Bank-Feed-Automation&type=date&legend=top-left)
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to open a pull request or issue to add new open-source bank feed tools, statement parsers, or updated pricing/metrics.
+
+---
+
+## 💖 Support
+
+Thank you for visiting **Awesome Bank Feed Automation**! 🙏
+
+If this curated list saved you time or helped you discover a great tool:
+- ⭐ **Star** this repository
+- 🍴 **Fork** it to customize your own stack
+- 📢 **Share** it with your team or community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+---
+
+## 📜 License
+
+[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
